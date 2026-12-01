@@ -1,0 +1,38 @@
+miavw MDT - Police Tablet for Unturned
+Copyright (c) 2026 miavw. All rights reserved.
+
+You may download this plugin and its UI mod for free and run them on your own
+Unturned servers, including public and community servers.
+
+You may NOT, without written permission from miavw:
+  - modify, decompile, disassemble or reverse engineer miavw.Mdt.dll
+    or the miavw_MDT_UI mod,
+  - reupload, redistribute or mirror the plugin or the mod, in whole or in part,
+  - sell the plugin or the mod, or bundle them with anything you sell,
+  - remove or change this notice, the credits or the "Created by miavw" label.
+
+Configuration files are yours: edit them as you like.
+
+The Inter font in the UI mod is licensed under the SIL Open Font License
+(see Inter-LICENSE.txt).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM THE USE OF THE SOFTWARE.
+
+------------------------------------------------------------------------------
+
+miavw MDT - Unturned Polis Tableti
+Telif hakkı (c) 2026 miavw. Tüm hakları saklıdır.
+
+Bu eklentiyi ve arayüz modunu ücretsiz indirip kendi Unturned sunucularında
+(herkese açık sunucular dahil) kullanabilirsin.
+
+miavw'nin yazılı izni olmadan:
+  - miavw.Mdt.dll dosyası ya da miavw_MDT_UI modu değiştirilemez, açılamaz,
+    tersine mühendislik yapılamaz,
+  - eklenti ya da mod (tamamı ya da bir kısmı) yeniden yüklenemez, dağıtılamaz,
+  - satılamaz, satılan bir şeyin içine konamaz,
+  - bu not, emeği geçenler ya da "Created by miavw" yazısı kaldırılamaz.
+
+Ayar dosyaları senindir, istediğin gibi düzenleyebilirsin.
