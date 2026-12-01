@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download the latest release</b></a>
+  <a href="../../releases/latest"><b>⬇ Download the plugin</b></a> &nbsp;·&nbsp; <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3849046021"><b>🧩 UI mod on the Steam Workshop</b></a>
 </p>
 
 ---
@@ -46,7 +46,7 @@
 
 1. Download `miavw_MDT_v1.0.zip` from [Releases](../../releases/latest).
 2. Copy `Rocket/Plugins/miavw.Mdt.dll` to your server's `Rocket/Plugins/` folder.
-3. Add the MDT UI Workshop mod to `WorkshopDownloadConfig.json`.
+3. Add the MDT UI Workshop mod **[3849046021](https://steamcommunity.com/sharedfiles/filedetails/?id=3849046021)** to `File_IDs` in your server's `WorkshopDownloadConfig.json`. Players download it automatically.
 4. Start the server. Give officers the `mdt.police` permission or add them with `/pd add <player>`.
 
 The full guide (configuration, MySQL setup, webhooks, permissions, commands) is in the `README.md` inside the download.
@@ -79,7 +79,7 @@ RocketMod roleplay sunucuları için polis tableti. Ücretsiz, Türkçe ve İngi
 - **Araç sorgu, olay raporları, notlar, ruhsatlar** ve rütbeli **kadro**.
 - **Her eylem için Discord webhook'u**, **Rocket izinleriyle polis**, dosya ya da MySQL ile kayıt.
 
-**Kurulum:** [Releases](../../releases/latest) kısmından zip'i indir, `miavw.Mdt.dll` dosyasını `Rocket/Plugins/` klasörüne koy, Workshop modunu ekle, sunucuyu aç. Ayrıntılı kurulum zip'in içindeki README'de.
+**Kurulum:** [Releases](../../releases/latest) kısmından zip'i indir, `miavw.Mdt.dll` dosyasını `Rocket/Plugins/` klasörüne koy, Workshop modunu (**[3849046021](https://steamcommunity.com/sharedfiles/filedetails/?id=3849046021)**) `WorkshopDownloadConfig.json` içindeki `File_IDs` listesine ekle, sunucuyu aç. Ayrıntılı kurulum zip'in içindeki README'de.
 
 **Lisans:** kendi sunucularında ücretsiz kullanabilirsin. Değiştirmek, açmak, yeniden yüklemek, dağıtmak ve satmak yasaktır. Bkz. [LICENSE.txt](LICENSE.txt).
 
